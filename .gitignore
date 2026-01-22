@@ -1,0 +1,15 @@
+# dependencies
+node_modules/
+backend/node_modules/
+
+# env
+.env
+.env.*
+
+# next
+.next/
+.vercel/
+
+# misc
+.DS_Store
+.vscode/
